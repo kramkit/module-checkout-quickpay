@@ -2,6 +2,14 @@
 
 Use this optional module with KramKit Checkout 0.6.2 or a later 0.6 release and [QuickPay for Magento 2](https://packagist.org/packages/quickpay/magento2) 2.5.4 through 2.5.x. Magento creates the order first. The official gateway uses the checkout session to start its payment window and handles the payment result.
 
+## Install with Composer
+
+This release candidate is for staging and provider sandbox testing. From your staging Magento project root, install the exact candidate with Composer.
+
+```sh
+composer require 'kramkit/module-checkout-quickpay:0.1.0-rc.1'
+```
+
 ## Store setup
 
 1. Install `quickpay/magento2:~2.5.4`, enable `QuickPay_Gateway` and configure the merchant account in the provider module. Include the API key and private key for the store scope. Keep these values in the gateway settings.
